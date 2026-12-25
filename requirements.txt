@@ -1,0 +1,26 @@
+# Requirements for the DeepSeek Harness Python Desktop Application
+
+# Core UI and Application Framework
+PyQt6>=6.5.0
+
+# LLM Inference Engine
+# Note: Installation requires specific flags for hardware acceleration.
+# For CUDA (NVIDIA):
+# pip install llama-cpp-python --force-reinstall --no-cache-dir --verbose --extra-index-url https://abetlen.github.io/llama-cpp-python/wheels/cu121
+# (Adjust cu121 to match your CUDA version)
+# For Vulkan:
+# pip install llama-cpp-python --force-reinstall --no-cache-dir --verbose --extra-index-url https://abetlen.github.io/llama-cpp-python/wheels/vulkan
+# For CPU only:
+# pip install llama-cpp-python
+
+# Screen Capture and Input
+mss
+pyautogui
+pyperclip
+
+# Hugging Face Interaction
+huggingface-hub
+
+# Configuration and Utility
+pydantic
+requests
