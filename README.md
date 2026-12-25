@@ -20,8 +20,8 @@ This project is a complete, modular desktop application built in pure Python usi
 
 1.  **Clone the Repository:**
     ```bash
-    git clone <repo-url>
-    cd deepseek-harness-python
+    git clone <https://github.com/megaworld12345/cua-harness>
+    gh repo clone megaworld12345/cua-harness
     ```
 
 2.  **Install Dependencies:**
